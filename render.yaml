@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: scramjet-app
+    name: scramjet
     runtime: node
     buildCommand: pnpm install
     startCommand: pnpm start
